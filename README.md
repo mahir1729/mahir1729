@@ -18,7 +18,8 @@ Passionate about building things with code and exploring data & machine learning
 - Exploring scikit-learn and basic ML models
 
 ### 📦 Featured Projects
-*(Coming soon — check back as I push my first projects!)*
+- **[python-data-analysis-starter](https://github.com/mahir1729/python-data-analysis-starter)** — Beginner data analysis projects with Pandas & NumPy
+- **[ml-learning-journey](https://github.com/mahir1729/ml-learning-journey)** — Tracking my progress while learning Machine Learning
 
 ### 📚 Currently Learning
 - Machine Learning foundations (supervised learning, evaluation metrics)
