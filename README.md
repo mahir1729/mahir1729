@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Mahir 👋
 
-<!--
-**mahir1729/mahir1729** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BSc Software Engineering Student (1st Semester)**  
+Passionate about building things with code and exploring data & machine learning.
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- Currently studying Software Engineering
+- Comfortable with **Python**, **NumPy**, and **Pandas**
+- Actively learning **Machine Learning** fundamentals
+- Love turning data into insights and building small useful tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Stack
+`Python` `NumPy` `Pandas` `Git` `Machine Learning (learning)`
+
+### 📈 What I'm working on
+- Strengthening my Python + data analysis skills
+- Building small projects to apply what I learn
+- Exploring scikit-learn and basic ML models
+
+### 📦 Featured Projects
+*(Coming soon — check back as I push my first projects!)*
+
+### 📚 Currently Learning
+- Machine Learning foundations (supervised learning, evaluation metrics)
+- Data cleaning & visualization with Pandas
+- Best practices in writing clean, readable Python code
+
+### 📧 Let's Connect
+Feel free to reach out if you want to collaborate on beginner-friendly projects or just chat about code!
+
+---
+
+💡 *Open to feedback, collaboration, and learning opportunities.*
